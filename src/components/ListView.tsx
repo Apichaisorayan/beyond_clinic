@@ -113,7 +113,7 @@ export default function ListView() {
               onClick={() => updateAppointmentStatus(appt.id, 'confirmed')}
               className="px-3.5 py-2 rounded-xl text-xs font-semibold transition-colors bg-sky-600 hover:bg-sky-700 text-white shadow-xs"
             >
-              ยืนยันนัด
+              ยืนยัน
             </button>
             <button
               onClick={() => handleCancelRequest(appt)}
