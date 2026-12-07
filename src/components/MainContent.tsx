@@ -17,20 +17,7 @@ export default function MainContent() {
       
       {activeView === 'list' && <ListFilters />}
 
-      {/* Schedule View Controls */}
-      {activeView === 'schedule' && (
-        <section className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-sm">
-          <label className="inline-flex items-center gap-2 text-xs sm:text-sm text-slate-600 cursor-pointer select-none shrink-0">
-            <input
-              type="checkbox"
-              checked={showCancelledOnSchedule}
-              onChange={(e) => setShowCancelledOnSchedule(e.target.checked)}
-              className="w-4 h-4 rounded border-slate-300 text-clinic-600 focus:ring-clinic-500"
-            />
-            <span>แสดงนัดที่ยกเลิกบนตาราง</span>
-          </label>
-        </section>
-      )}
+ 
 
       {/* Loading State */}
       {uiStatus === 'loading' && (
