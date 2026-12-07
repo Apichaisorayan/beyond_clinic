@@ -169,13 +169,6 @@ src/
 
 ---
 
-## 📚 เอกสารเพิ่มเติม
-
-- **[CODE_DOCUMENTATION.md](./CODE_DOCUMENTATION.md)** - อธิบายโค้ดทุกส่วนอย่างละเอียด
-- **[REQUIREMENTS_CHECKLIST.md](./REQUIREMENTS_CHECKLIST.md)** - ตรวจสอบความสมบูรณ์ตามโจทย์
-
----
-
 ## 🛠 เทคโนโลยี
 
 - **Next.js 16** - React Framework
