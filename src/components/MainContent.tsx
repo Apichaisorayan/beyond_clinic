@@ -20,10 +20,6 @@ export default function MainContent() {
       {/* Schedule View Controls */}
       {activeView === 'schedule' && (
         <section className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 bg-white rounded-2xl border border-slate-200 px-4 py-3 shadow-sm">
-          <div className="flex items-center gap-2 text-sm text-slate-700">
-            <span className="inline-flex items-center justify-center w-6 h-6 rounded-lg bg-clinic-50 text-clinic-700 font-bold text-xs">+</span>
-            <span>คลิกที่ช่องว่างเพื่อเพิ่มนัดหมาย หรือคลิกที่กล่องนัดเพื่อดูรายละเอียดและเปลี่ยนสถานะ</span>
-          </div>
           <label className="inline-flex items-center gap-2 text-xs sm:text-sm text-slate-600 cursor-pointer select-none shrink-0">
             <input
               type="checkbox"
